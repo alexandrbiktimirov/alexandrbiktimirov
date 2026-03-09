@@ -3,13 +3,15 @@ Welcome to my GitHub profile! I'm a software engineer with a passion for buildin
 ---
 
 ## 💻 Skills
-- **Web Development:** HTML, CSS, JavaScript.
-- **Programming:** Java, C++, C#, Python.
+**Front-end:** HTML, CSS, JavaScript, TypeScript, React.  
+**Back-end:** Java, Spring, Hibernate.  
+**DevOps:** Docker, Kubernetes, AWS.  
+**Databases:** PostgreSQL, MongoDB, Redis.  
 
 ---
 
 ## 🔧 Currently working on:
-- [**Library**](https://github.com/alexandrbiktimirov/Innowise-Task1-Library)
+- [**PC Shop**](https://github.com/alexandrbiktimirov/Innowise-Task1-Library)
 
 ---
 

@@ -10,11 +10,6 @@ Welcome to my GitHub profile! I'm a software engineer with a passion for buildin
 
 ---
 
-## 🔧 Currently working on:
-- [**PC Shop**](https://github.com/alexandrbiktimirov/Innowise-Task1-Library)
-
----
-
 ## 📬 Reach Me
 - **Email:** [biktimiorvalexandr@gmail.com](mailto:biktimiorvalexandr@gmail.com)  
 - **LinkedIn:** [Oleksandr Biktimirov](https://www.linkedin.com/in/oleksandr-biktimirov-5b4b6926b/)
